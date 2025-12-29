@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { TrendingUp, Zap, Users, BarChart3, Calendar, Leaf, Award, Target, ArrowRight, Activity } from 'lucide-react';
 
-const CarbonCalculator = ({ userName = "Furkan Ayakdaş" }) => {
+const CarbonCalculator = ({ userName = "Mehmet" }) => {
   // Hotel mapping
   const hotelMapping = {
     'GSR': 'İstanbul Otel',
